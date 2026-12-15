@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=210&section=header&text=Dat%20Phan&fontSize=52&fontColor=ffffff&desc=Frontend%20%26%20Full-Stack%20Engineer%20%E2%80%A2%20Design%20Systems%20%E2%80%A2%20Interactive%20Web&descSize=18&descAlignY=72&animation=fadeIn" width="100%" alt="Dat Phan Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=210&section=header&text=Dat%20Phan&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Frontend%20%2F%20Full-Stack%20Engineer%20%E2%80%A2%20Design%20Systems%20%E2%80%A2%20Interactive%20Web&descSize=17&descAlignY=63&animation=fadeIn" width="100%" alt="Dat Phan Banner" />
 
 <!-- Typing Animation -->
 <a href="https://phanvandat.id.vn">
