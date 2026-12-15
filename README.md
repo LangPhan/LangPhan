@@ -50,7 +50,7 @@ Hi, I'm **Dat Phan** (*Phan Văn Đạt*) — a **Frontend & Full-Stack Engineer
 | **🧩 Dat UI** | Animated shadcn component registry with 60fps Motion primitives, 6 color presets & CLI JSON distribution | `Next.js 15` `React 19` `Tailwind CSS` `Motion` `shadcn` | [Repo](https://github.com/LangPhan/dat-ui) · [Live Demo](https://dat-ui.vercel.app) |
 | **🏠 HomeScope SG** | Full-stack Singapore property portal with multi-filter map viewport search, SSR listings, HDB resale analytics & guarded AI advisor | `Next.js 16` `PHP` `Nginx` `Docker` `SSR` | [Repo](https://github.com/LangPhan/homescope-sg) · [Live Demo](https://homescope-sg.vercel.app) |
 | **🏢 SpaceHub** | Coworking & event space booking marketplace with Stripe signed webhooks, Geocoder proximity search & Sidekiq workers | `Rails 8.1` `MySQL 8` `Redis` `React 18` `Stripe` | [Repo](https://github.com/LangPhan/spacehub) · [Live Demo](https://spacehub-rose.vercel.app) |
-| **🧪 Learn FE Path** | Interactive Front-End System Design Studio featuring 86 core skills, 17 visualizers, 37 unit-tested coding challenges & offline sandbox | `React` `TypeScript` `CodeMirror 6` `Vite` `Vitest` | [Repo](https://github.com/LangPhan/learn-fe-path) |
+| **🧪 Learn FE Path** | Interactive Front-End System Design Studio featuring 86 core skills, 17 visualizers, 37 unit-tested coding challenges & offline sandbox | `React` `TypeScript` `CodeMirror 6` `Vite` `Vitest` | [Repo](https://github.com/LangPhan/learn-fe-path) · [Live Demo](https://learn-fe-path.vercel.app) |
 
 <details>
 <summary><strong>✨ More Selected Work — 3D/Editorial Web, Learning Studio & Desktop</strong></summary>
