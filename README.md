@@ -49,7 +49,7 @@ Hi, I'm **Dat Phan** (*Phan Văn Đạt*) — a **Frontend & Full-Stack Engineer
 | **📡 NexOps Control** | Real-time B2B telemetry & mesh topology console with FSM canary rollouts, custom SVG charts & 5,000-node HTML5 Canvas | `React 18` `TypeScript` `TanStack Query v5` `Canvas` `Vitest` | [Repo](https://github.com/LangPhan/nexops-control) · [Live Demo](https://nexops-control.vercel.app) |
 | **🧩 Dat UI** | Animated shadcn component registry with 60fps Motion primitives, 6 color presets & CLI JSON distribution | `Next.js 15` `React 19` `Tailwind CSS` `Motion` `shadcn` | [Repo](https://github.com/LangPhan/dat-ui) · [Live Demo](https://dat-ui.vercel.app) |
 | **🏠 HomeScope SG** | Full-stack Singapore property portal with multi-filter map viewport search, SSR listings, HDB resale analytics & guarded AI advisor | `Next.js 16` `PHP` `Nginx` `Docker` `SSR` | [Repo](https://github.com/LangPhan/homescope-sg) · [Live Demo](https://homescope-sg.vercel.app) |
-| **🏢 SpaceHub** | Coworking & event space booking marketplace with Stripe signed webhooks, Geocoder proximity search & Sidekiq workers | `Rails 8.1` `MySQL 8` `Redis` `React 18` `Stripe` | [Repo](https://github.com/LangPhan/spacehub) · [Live Demo](https://spacehub-rose.vercel.app) |
+| **🎓 DevPath Studio** | Interactive 30-week full-stack engineering studio spanning 6 tracks, 26 lessons, interactive labs & NexOrder Enterprise capstone | `Next.js 16` `React 19` `TypeScript` `GSAP` `Motion` | [Repo](https://github.com/LangPhan/dev-path) · [Live Demo](https://dev-path-pied.vercel.app) |
 | **🧪 Learn FE Path** | Interactive Front-End System Design Studio featuring 86 core skills, 17 visualizers, 37 unit-tested coding challenges & offline sandbox | `React` `TypeScript` `CodeMirror 6` `Vite` `Vitest` | [Repo](https://github.com/LangPhan/learn-fe-path) · [Live Demo](https://learn-fe-path.vercel.app) |
 
 <details>
@@ -59,7 +59,7 @@ Hi, I'm **Dat Phan** (*Phan Văn Đạt*) — a **Frontend & Full-Stack Engineer
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🎓 DevPath Studio** | Interactive full-stack learning studio & 30-week roadmap tracker spanning 6 tracks, 21 lessons & NexOrder capstone | `Next.js 16` `React 19` `GSAP` `Motion` | [Repo](https://github.com/LangPhan/dev-path) · [Live Demo](https://dev-path-pied.vercel.app) |
+| **🏢 SpaceHub** | Coworking & event space booking marketplace with Stripe signed webhooks, Geocoder proximity search & Sidekiq workers | `Rails 8.1` `MySQL 8` `Redis` `React 18` `Stripe` | [Repo](https://github.com/LangPhan/spacehub) · [Live Demo](https://spacehub-rose.vercel.app) |
 | **👁️ Aurea Eye Institute** | Six-act luxury editorial web experience for a Zurich ophthalmology institute with Three.js optics shader & GSAP scroll narrative | `Next.js 16` `React 19` `Three.js` `GSAP` `Lenis` | [Repo](https://github.com/LangPhan/aurea-eye-institute) · [Live Demo](https://aurea-eye-institute.vercel.app) |
 | **🪑 Phiro Redesign** | 3D furniture CGI & digital twin portal with 120,000-asset virtualized media grid, inertial Canvas 360° & Three.js PBR studio | `Next.js` `React 19` `Three.js` `Canvas` | [Repo](https://github.com/LangPhan/phiro-redesign) · [Live Demo](https://phiro-redesign.vercel.app) |
 | **🏛️ Halstead Group** | Editorial corporate website for an industrial holding company with 28-year timeline & integrated Content Studio CMS | `Next.js` `TypeScript` `Tailwind CSS` `CMS` | [Repo](https://github.com/LangPhan/halstead-gr-landpage) · [Live Demo](https://halstead-gr-landpage.vercel.app) |
