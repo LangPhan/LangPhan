@@ -82,7 +82,7 @@ Hi, I'm **Dat Phan** (*Phan Văn Đạt*) — a **Frontend & Full-Stack Engineer
 
 **Backend & Databases**
 <br />
-<img src="https://skillicons.dev/icons?i=java,spring,ruby,rails,php,nodejs,postgres,mysql,redis&perline=9" alt="Backend & Database Skills" />
+<img src="https://skillicons.dev/icons?i=java,spring,php,nodejs,postgres,mysql,redis&perline=9" alt="Backend & Database Skills" />
 
 <br /><br />
 
